@@ -48,6 +48,8 @@ Cursor users can copy `.cursor/rules/stationery-times.mdc`. Coding agents workin
 
 ## Use it from the command line
 
+The official CLI is also published on its own as [stationerytimes-cli](https://www.npmjs.com/package/stationerytimes-cli) (source in `cli/`): `npm install -g stationerytimes-cli`, then `stationerytimes ask "..."`.
+
 ```sh
 npx stationerytimes-mcp ask "best fountain pen for beginners"
 npx stationerytimes-mcp refill "Zebra Sarasa Clip 0.5"

@@ -1,0 +1,16 @@
+{
+  "name": "stationerytimes-cli",
+  "version": "1.0.0",
+  "description": "Official Stationery Times command-line tool: search sourced stationery guides, look up pen refills, product facts, pen shows and stores from your terminal. Free, read-only, no API key.",
+  "type": "module",
+  "bin": { "stationerytimes": "bin/stationerytimes.js", "stationerytimes-cli": "bin/stationerytimes.js" },
+  "files": ["bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "dependencies": { "stationerytimes-mcp": "^1.0.0" },
+  "keywords": ["cli", "stationery", "fountain-pen", "refills", "ink", "notebooks", "api", "mcp", "ai-agents"],
+  "homepage": "https://stationerytimes.com/developers/",
+  "repository": { "type": "git", "url": "git+https://github.com/stationerytimes/stationerytimes-mcp.git", "directory": "cli" },
+  "bugs": { "url": "https://stationerytimes.com/contact/", "email": "hello.stationerytimes@gmail.com" },
+  "author": { "name": "Stationery Times", "email": "hello.stationerytimes@gmail.com", "url": "https://stationerytimes.com" },
+  "license": "MIT"
+}
