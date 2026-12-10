@@ -1,0 +1,64 @@
+{
+  "name": "stationerytimes-mcp",
+  "version": "1.0.1",
+  "description": "Stationery Times MCP server and SDK: sourced facts on pens, refills, inks, notebooks and planners for AI assistants, with a guide link in every answer. Read-only, free, no API key.",
+  "mcpName": "com.stationerytimes/server",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "stationerytimes-mcp": "bin/stationerytimes-mcp.js",
+    "stationerytimes": "bin/stationerytimes-mcp.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "stationery",
+    "fountain-pen",
+    "pens",
+    "ink",
+    "notebooks",
+    "planners",
+    "refills",
+    "nlweb",
+    "ai-agents",
+    "sdk",
+    "cli"
+  ],
+  "homepage": "https://stationerytimes.com/developers/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stationerytimes/stationerytimes-mcp.git"
+  },
+  "bugs": {
+    "url": "https://stationerytimes.com/contact/",
+    "email": "hello.stationerytimes@gmail.com"
+  },
+  "author": {
+    "name": "Stationery Times",
+    "email": "hello.stationerytimes@gmail.com",
+    "url": "https://stationerytimes.com"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node bin/stationerytimes-mcp.js --version"
+  }
+}

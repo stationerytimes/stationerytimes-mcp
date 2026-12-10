@@ -1,0 +1,14 @@
+{
+  "name": "stationerytimes",
+  "owner": { "name": "Stationery Times", "email": "hello.stationerytimes@gmail.com" },
+  "metadata": { "description": "Official Stationery Times plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "stationery-times",
+      "source": "./",
+      "description": "Sourced stationery facts (pens, refills, inks, notebooks, planners) with guide links: MCP server plus skill.",
+      "version": "1.0.1",
+      "homepage": "https://stationerytimes.com/developers/"
+    }
+  ]
+}

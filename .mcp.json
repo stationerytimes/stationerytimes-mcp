@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stationery-times": {
+      "type": "http",
+      "url": "https://stationerytimes.com/mcp"
+    }
+  }
+}
