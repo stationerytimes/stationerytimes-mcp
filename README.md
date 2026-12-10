@@ -1,5 +1,7 @@
 # stationerytimes-mcp
 
+[![mcptry](https://mcptry.com/badge/com.stationerytimes/server)](https://mcptry.com/servers/com.stationerytimes/server)
+
 <!-- mcp-name: com.stationerytimes/server -->
 
 The official MCP server, SDK and CLI of [Stationery Times](https://stationerytimes.com), the open reference on pens, refills, inks, paper, notebooks and planners. Every answer carries the guide link and the date its facts were checked, so an assistant can cite the page. Free, read-only, no API key, no account.
