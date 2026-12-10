@@ -1,10 +1,22 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "stationery-times",
   "version": "1.0.1",
   "description": "Sourced stationery facts for Claude: pens, refills, inks, paper, notebooks and planners from Stationery Times, with the guide link in every answer. Adds the read-only Stationery Times MCP server and the stationery-times skill.",
-  "author": { "name": "Stationery Times", "email": "hello.stationerytimes@gmail.com", "url": "https://stationerytimes.com" },
+  "author": {
+    "name": "Stationery Times",
+    "email": "hello.stationerytimes@gmail.com",
+    "url": "https://stationerytimes.com"
+  },
   "homepage": "https://stationerytimes.com/developers/",
   "repository": "https://github.com/stationerytimes/stationerytimes-mcp",
   "license": "MIT",
-  "keywords": ["stationery", "fountain-pen", "refills", "ink", "notebooks", "mcp"]
+  "keywords": [
+    "stationery",
+    "fountain-pen",
+    "refills",
+    "ink",
+    "notebooks",
+    "mcp"
+  ]
 }
